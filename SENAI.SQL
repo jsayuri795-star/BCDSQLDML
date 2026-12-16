@@ -1,3 +1,5 @@
+READ
+
 --  ATIVIDADE --
 -- 1. Consulte todos os campos da entidade produto
 USE vendas_informatica;
