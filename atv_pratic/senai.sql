@@ -1,3 +1,5 @@
+LIKE
+  
 -- Atividade BCDMYSQL --
 -- 1. Consulte todos os campos (atributos) da entidade produto onde o nome do produto comece com a letra "D".
 USE vendas_informatica;
