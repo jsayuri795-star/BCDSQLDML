@@ -1,4 +1,4 @@
--- Atividade prática MySQL DML (DELETE)
+DELETE
 
 -- 1. Excluir o cliente que possui o código 5
 
