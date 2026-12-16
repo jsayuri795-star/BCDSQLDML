@@ -1,4 +1,5 @@
-
+BETWEEN
+    
 -- 1. Consulte todos os campos (atributos) da entidade produto onde contemplem todo o mês de Março de 202
 USE vendas_informatica;
 SELECT *
